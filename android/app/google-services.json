@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "685650565131",
+    "project_id": "bki-digital-school-6d89c",
+    "storage_bucket": "bki-digital-school-6d89c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685650565131:android:c48c535deec7d30d66cf0e",
+        "android_client_info": {
+          "package_name": "in.india.eeducation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIC9KDoCtVtIKDWkqqUXxFXZdKHTTQJvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685650565131:android:aef51b4531b6e54c66cf0e",
+        "android_client_info": {
+          "package_name": "in.school.bkidigital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIC9KDoCtVtIKDWkqqUXxFXZdKHTTQJvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
